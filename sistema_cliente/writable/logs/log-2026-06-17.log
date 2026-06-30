@@ -1,0 +1,26 @@
+CRITICAL - 2026-06-17 00:11:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templates/pedido.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templates/pedido.php')
+ 2 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('templates/pedido', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/cliente/inicio', [], true)
+ 4 APPPATH\Controllers\ClienteController.php(9): view('pages/cliente/inicio')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ClienteController->inicio()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClienteController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-17 00:12:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templates/pedido.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templates/pedido.php')
+ 2 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('templates/pedido', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/cliente/inicio', [], true)
+ 4 APPPATH\Controllers\ClienteController.php(9): view('pages/cliente/inicio')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ClienteController->inicio()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClienteController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

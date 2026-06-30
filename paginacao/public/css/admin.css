@@ -1,0 +1,496 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* ============================= */
+/* Estrutura geral */
+/* ============================= */
+
+.admin-navbar {
+    min-height: 56px;
+}
+
+.sidebar-desktop {
+    min-height: calc(100vh - 56px);
+    border-right: 1px solid #dee2e6;
+    background: #ffffff;
+}
+
+.conteudo-admin {
+    min-height: calc(100vh - 56px);
+    background: #f8f9fa;
+}
+
+.usuario-topo {
+    font-size: 14px;
+}
+
+/* ============================= */
+/* Menu lateral */
+/* ============================= */
+
+.menu-titulo {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6c757d;
+    margin-bottom: 12px;
+}
+
+.menu-link {
+    display: block;
+    padding: 10px 12px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    color: #212529;
+    text-decoration: none;
+}
+
+.menu-link:hover {
+    background-color: #e9ecef;
+    color: #212529;
+}
+
+.menu-link.ativo {
+    background-color: #212529;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ============================= */
+/* Cards gerais */
+/* ============================= */
+
+.card-admin {
+    border: 0;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.card-body {
+    border-radius: 12px;
+}
+
+/* ============================= */
+/* Filtros */
+/* ============================= */
+
+.form-filtros {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+/* ============================= */
+/* Tabelas */
+/* ============================= */
+
+.tabela-admin th,
+.table th {
+    white-space: nowrap;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* ============================= */
+/* Imagens */
+/* ============================= */
+
+.foto-tabela {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.foto-perfil-preview {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #dee2e6;
+    border-radius: 50%;
+}
+
+/* ============================= */
+/* Badges de disponibilidade */
+/* ============================= */
+
+.badge-disponivel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #198754;
+    color: #198754;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.badge-indisponivel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* ============================= */
+/* Cards de resumo */
+/* ============================= */
+
+.cards-resumo {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card-resumo {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.card-resumo span {
+    display: block;
+    color: #6c757d;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card-resumo strong {
+    display: block;
+    font-size: 24px;
+    color: #111827;
+}
+
+/* ============================= */
+/* Gráficos atuais da vendas.php */
+/* Classes usadas:
+   .painel-grafico-card
+   .painel-grafico-cabecalho
+   .grafico-colunas
+   .grafico-coluna-item
+   .grafico-coluna-valor
+   .grafico-coluna-area
+   .grafico-coluna-barra
+   .grafico-coluna-barra-totem
+   .grafico-coluna-label
+   .grafico-coluna-sub
+*/
+/* ============================= */
+
+.painel-grafico-card {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 24px;
+}
+
+.painel-grafico-cabecalho {
+    margin-bottom: 24px;
+}
+
+.painel-grafico-cabecalho h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.painel-grafico-cabecalho p {
+    margin: 6px 0 0 0;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+/* Área total do gráfico */
+
+.grafico-colunas {
+    width: 100%;
+    min-height: 320px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 24px;
+    padding: 24px 12px 12px 12px;
+    overflow-x: auto;
+    border-top: 1px solid #f1f3f5;
+}
+
+/* Cada grupo: valor + barra + data/totem + descrição */
+
+.grafico-coluna-item {
+    width: 120px;
+    min-width: 120px;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+/* Valor no topo da coluna */
+
+.grafico-coluna-valor {
+    width: 100%;
+    min-height: 28px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+    text-align: center;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+/* Fundo da coluna */
+
+.grafico-coluna-area {
+    width: 56px;
+    height: 180px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: #eef2f7;
+    border: 1px solid #dbe3ec;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+}
+
+/* Barra azul do gráfico por dia */
+
+.grafico-coluna-barra {
+    display: block;
+    width: 100%;
+    min-height: 4px;
+    background: #0d6efd;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Barra verde do gráfico por totem */
+
+.grafico-coluna-barra-totem {
+    background: #198754;
+}
+
+/* Data ou número do totem */
+
+.grafico-coluna-label {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+    text-align: center;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+/* Texto secundário */
+
+.grafico-coluna-sub {
+    width: 100%;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #6c757d;
+    text-align: center;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+/* ============================= */
+/* Compatibilidade com modelo antigo */
+/* Mantido para não quebrar se alguma tela ainda usar essas classes */
+/* ============================= */
+
+.grafico-vendas,
+.grafico-totens {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 24px;
+}
+
+.cabecalho-grafico {
+    margin-bottom: 22px;
+}
+
+.cabecalho-grafico h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.cabecalho-grafico p {
+    margin: 6px 0 0 0;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.barra-grupo {
+    display: grid;
+    grid-template-columns: 120px 1fr 180px;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.barra-data {
+    font-weight: 700;
+    color: #111827;
+}
+
+.barra-area {
+    height: 22px;
+    background: #eef2f7;
+    border: 1px solid #dbe3ec;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.barra-venda {
+    height: 100%;
+    background: #0d6efd;
+    border-radius: 999px;
+}
+
+.barra-valor {
+    text-align: right;
+}
+
+.barra-valor strong {
+    display: block;
+    color: #111827;
+    font-size: 14px;
+}
+
+.barra-valor span {
+    display: block;
+    color: #6c757d;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+.lista-grafico-totens {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.linha-grafico-totem {
+    display: grid;
+    grid-template-columns: 120px 1fr 190px;
+    gap: 14px;
+    align-items: center;
+}
+
+.totem-label {
+    font-weight: 700;
+    color: #111827;
+}
+
+.totem-barra-area {
+    height: 22px;
+    background: #eef2f7;
+    border: 1px solid #dbe3ec;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.totem-barra {
+    height: 100%;
+    background: #198754;
+    border-radius: 999px;
+}
+
+.totem-valores {
+    text-align: right;
+}
+
+.totem-valores strong {
+    display: block;
+    color: #111827;
+    font-size: 14px;
+}
+
+.totem-valores span {
+    display: block;
+    color: #6c757d;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+/* ============================= */
+/* Responsivo */
+/* ============================= */
+
+@media (max-width: 900px) {
+    .cards-resumo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .barra-grupo,
+    .linha-grafico-totem {
+        grid-template-columns: 1fr;
+    }
+
+    .barra-valor,
+    .totem-valores {
+        text-align: left;
+    }
+}
+
+@media (max-width: 767px) {
+    .conteudo-admin {
+        min-height: auto;
+    }
+
+    .grafico-colunas {
+        min-height: 280px;
+        gap: 16px;
+        padding: 20px 8px 8px 8px;
+    }
+
+    .grafico-coluna-item {
+        width: 96px;
+        min-width: 96px;
+        height: 245px;
+    }
+
+    .grafico-coluna-area {
+        width: 46px;
+        height: 155px;
+    }
+}
+
+@media (max-width: 500px) {
+    .cards-resumo {
+        grid-template-columns: 1fr;
+    }
+}
